@@ -1,0 +1,254 @@
+/* Variables de color de marca */
+:root {
+    --primary-color: #0066FF;
+    --primary-hover: #0052cc;
+    --dark-bg: #0b1120;
+    --card-bg: #1e293b;
+    --text-light: #ffffff;
+    --text-gray: #94a3b8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: var(--text-light);
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: var(--dark-bg);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+.logo a span {
+    color: var(--primary-color);
+}
+
+.navbar nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar nav a {
+    color: var(--text-gray);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Banner */
+.hero-banner {
+    background: linear-gradient(rgba(11, 17, 32, 0.8), rgba(11, 17, 32, 0.9)), url('https://i.ibb.co/L5r1R94/image-1.png') center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.banner-overlay h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.banner-overlay p {
+    color: var(--text-gray);
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+/* Botones */
+.btn {
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    box-shadow: 0 4px 15px rgba(0, 102, 255, 0.4);
+}
+
+.btn-outline {
+    border: 2px solid var(--primary-color);
+    color: var(--text-light);
+    margin-left: 10px;
+}
+
+.btn-outline:hover {
+    background-color: var(--primary-color);
+}
+
+/* Catálogo */
+.catalog-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.catalog-section h2 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 25px;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-icon {
+    font-size: 40px;
+    color: var(--primary-color);
+    margin: 20px 0;
+}
+
+.price {
+    margin: 15px 0;
+    font-size: 1.2rem;
+}
+
+.price del {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.badge.sale { background-color: #ef4444; }
+.badge.new { background-color: #10b981; }
+
+.btn-cart {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--primary-color);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-cart:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-bg);
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding: 40px 5% 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-brand p {
+    color: var(--text-gray);
+    max-width: 300px;
+    margin-top: 10px;
+}
+
+.footer-nav ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.footer-nav a {
+    color: var(--text-gray);
+    text-decoration: none;
+    line-height: 2;
+}
+
+.footer-social h3 {
+    margin-bottom: 15px;
+}
+
+/* Botón Exclusivo Instagram */
+.instagram-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-size: 26px;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 102, 255, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.instagram-btn:hover {
+    transform: translateY(-4px) scale(1.1);
+    box-shadow: 0 8px 25px rgba(0, 102, 255, 0.7);
+    background-color: var(--primary-hover);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    color: var(--text-gray);
+    font-size: 0.85rem;
+}
