@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="bk-customer-fields">
                     <div class="bk-field-group">
                         <label for="bk-customer-name">Tu nombre <span class="bk-optional">(opcional)</span></label>
-                        <input type="text" id="bk-customer-name" placeholder="Ej. Juan Carlos" autocomplete="name">
+                        <input type="text" id="bk-customer-name" placeholder="Ej. Gabriel Silvestre" autocomplete="name">
                     </div>
                     <div class="bk-field-group">
                         <label for="bk-delivery-method">Entrega <span class="bk-optional">(opcional)</span></label>
