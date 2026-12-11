@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Costos de envío en Concepción, Tucumán y alrededores
     const STORE_SHIPPING_COSTS = {
-        'Dentro de Concepción': 1500,
+        'Dentro de Concepción': $1000,
         'Alrededores de Concepción': 0
     };
 
