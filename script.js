@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="bk-customer-fields">
                     <div class="bk-field-group">
                         <label for="bk-customer-name">Tu nombre <span class="bk-optional">(opcional)</span></label>
-                        <input type="text" id="bk-customer-name" placeholder="Ej. Lucas Gómez" autocomplete="name">
+                        <input type="text" id="bk-customer-name" placeholder="Ej. Juan Carlos" autocomplete="name">
                     </div>
                     <div class="bk-field-group">
                         <label for="bk-delivery-method">Entrega <span class="bk-optional">(opcional)</span></label>
@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         <label for="bk-delivery-store">Zona de envío <span class="bk-optional">(opcional)</span></label>
                         <select id="bk-delivery-store">
                             <option value="">Seleccionar zona (a coordinar)</option>
-                            <option value="Dentro de Concepción">Dentro de Concepción (+$1.500)</option>
+                            <option value="Dentro de Concepción">Dentro de Concepción (+$1.000)</option>
                             <option value="Alrededores de Concepción">Alrededores de Concepción (a coordinar)</option>
                         </select>
                     </div>
