@@ -95,7 +95,7 @@ body {
     background:
         radial-gradient(circle at top center, rgba(239, 68, 68, 0.12), transparent 65%),
         linear-gradient(rgba(7, 8, 10, 0.28), rgba(7, 8, 10, 0.55)),
-        url('imag/Babylon-K77.jpeg') center/cover no-repeat;
+        url('imagen/Babylon-K77.jpeg') center/cover no-repeat;
     background-color: var(--dark-bg);
     height: 70vh;
     display: flex;
