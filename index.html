@@ -21,9 +21,9 @@
     <!-- Encabezado / Navbar -->
     <header class="navbar">
         <div class="logo">
-            <a href="#">BK FIX <span>STORE</span></a>
+            <a href="#inicio">BK FIX <span>STORE</span></a>
         </div>
-        <nav>
+        <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#categorias">Categorías</a></li>
@@ -37,7 +37,7 @@
     <section id="inicio" class="hero-banner">
         <div class="banner-overlay">
             <h1>Equipa tus dispositivos con el mejor estilo y protección</h1>
-            <p>Descubre nuestra colección de fundas, cargadores de alta velocidad, auriculares inalámbricos.</p>
+            <p>Descubre nuestra colección de fundas, cargadores de alta velocidad y auriculares inalámbricos.</p>
             <div class="banner-buttons">
                 <a href="#catalogo" class="btn btn-primary">Ver Productos</a>
                 <a href="#categorias" class="btn btn-outline">Explorar Categorías</a>
@@ -48,36 +48,124 @@
     <!-- Catálogo de Productos -->
     <section id="catalogo" class="catalog-section">
         <h2>Catálogo de Productos</h2>
+
+        <!-- Buscador y Filtros -->
+        <div class="catalog-toolbar" id="categorias">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+                <input
+                    type="text"
+                    id="bk-search-input"
+                    placeholder="Buscar Cargadores, Auriculares, Funda, Vidrios Templados Antiespias y 9D, Cubre Camaras..."
+                    aria-label="Buscar productos en el catálogo"
+                >
+                <button
+                    type="button"
+                    id="bk-clear-search"
+                    class="clear-search-btn"
+                    aria-label="Limpiar búsqueda"
+                    style="display: none;"
+                >
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="filter-pills" role="group" aria-label="Filtrar por categoría">
+                <button type="button" class="filter-btn active" data-category="todos">Todos</button>
+                <button type="button" class="filter-btn" data-category="cargadores">Cabezal Rápido 20W USB-C / Cargador Completo Carga Rápido 25W USB-C</button>
+                <button type="button" class="filter-btn" data-category="cables">Cables C a Lightning / Cables C a C</button>
+                <button type="button" class="filter-btn" data-category="auriculares">Airpods Pro 2 / Earpods Lightning</button>
+                <button type="button" class="filter-btn" data-category="fundas">Fundas</button>
+                <button type="button" class="filter-btn" data-category="templados">Vidrios Templados Antiespias y 9D</button>
+                <button type="button" class="filter-btn" data-category="cubre-camaras">Protector de Camaras 17 PRO / 17 PRO MAX</button>
+            </div>
+        </div>
+
+        <!-- Grilla de Productos -->
         <div class="product-grid">
-            <div class="product-card">
+            <article class="product-card" data-category="cargadores" data-product="cabezal-20w">
                 <span class="badge sale">Oferta</span>
-                <i class="fa-solid fa-charging-station product-icon"></i>
-                <h3>Cargador Rápido 20W USB-C</h3>
-                <p class="price"><strong>$15.000</strong> <del>$18.000</del></p>
-                <button class="btn-cart"><i class="fa-solid fa-cart-shopping"></i> Agregar al Carrito</button>
-            </div>
+                <div class="product-media">
+                    <img src="imag/Cabezal-20w.png" alt="Cabezal Carga Rápido 20W USB-C">
+                </div>
+                <h3>Cabezal Carga Rápido 20W USB-C</h3>
+                <p class="price"><strong>$10.000</strong> <del>$15.000</del></p>
+                <button type="button" class="btn-cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Agregar al Carrito</button>
+            </article>
+
+            <article class="product-card" data-category="cargadores" data-product="cargador-25w">
+                <span class="badge sale">Oferta</span>
+                <div class="product-media">
+                    <img src="imag/Cargador-Completo-Carga-Rapido-25W-USB-C.png" alt="Cargador Completo Carga Rápido 25W USB C + Cable C a Lightning">
+                </div>
+                <h3>Cargador Completo Carga Rápido 25W USB C + Cable C a Lightning</h3>
+                <p class="price"><strong>$12.000</strong> <del>$18.000</del></p>
+                <button type="button" class="btn-cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Agregar al Carrito</button>
+            </article>
+
+            <article class="product-card" data-category="cables" data-product="cable-lightning">
+                <div class="product-media">
+                    <img src="imag/Cables-C-a-Lightning.png" alt="Cables C a Lightning">
+                </div>
+                <h3>Cables C a Lightning</h3>
+                <p class="price"><strong>$4.000</strong></p>
+                <button type="button" class="btn-cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Agregar al Carrito</button>
+            </article>
+
+            <article class="product-card" data-category="cables" data-product="cable-cc">
+                <div class="product-media">
+                    <img src="imag/Cables-C-a-C-1M.png" alt="Cables C a C 1M">
+                </div>
+                <h3>Cables C a C 1M</h3>
+                <p class="price"><strong>$5.000</strong></p>
+                <button type="button" class="btn-cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Agregar al Carrito</button>
+            </article>
             
-            <div class="product-card">
-                <span class="badge new">Nuevo</span>
-                <i class="fa-solid fa-headphones product-icon"></i>
-                <h3>Auriculares Bluetooth TWS Pro</h3>
-                <p class="price"><strong>$28.500</strong></p>
-                <button class="btn-cart"><i class="fa-solid fa-cart-shopping"></i> Agregar al Carrito</button>
-            </div>
+            <article class="product-card" data-category="auriculares" data-product="airpods-pro-2">
+                <span class="badge sale">Oferta</span>
+                <div class="product-media">
+                    <img src="imag/Airpods-pro-2.png" alt="Airpods Pro 2">
+                </div>
+                <h3>Airpods Pro 2</h3>
+                <p class="price"><strong>$25.000</strong> <del>$30.000</del></p>
+                <button type="button" class="btn-cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Agregar al Carrito</button>
+            </article>
 
-            <div class="product-card">
-                <i class="fa-solid fa-mobile-screen-button product-icon"></i>
-                <h3>Funda Silicona Antishock MagSafe</h3>
-                <p class="price"><strong>$12.000</strong></p>
-                <button class="btn-cart"><i class="fa-solid fa-cart-shopping"></i> Agregar al Carrito</button>
-            </div>
+            <article class="product-card" data-category="auriculares" data-product="earpods-lightning">
+                <span class="badge sale">Oferta</span>
+                <div class="product-media">
+                    <img src="imag/Earpods-Lightning.png" alt="Earpods Lightning">
+                </div>
+                <h3>Earpods Lightning</h3>
+                <p class="price"><strong>$12.000</strong> <del>$15.000</del></p>
+                <button type="button" class="btn-cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Agregar al Carrito</button>
+            </article>
 
-            <div class="product-card">
-                <i class="fa-solid fa-clock product-icon"></i>
-                <h3>Smartwatch Deportivo Fit Pro</h3>
-                <p class="price"><strong>$45.000</strong></p>
-                <button class="btn-cart"><i class="fa-solid fa-cart-shopping"></i> Agregar al Carrito</button>
-            </div>
+            <article class="product-card" data-category="fundas" data-product="funda-magsafe">
+                <div class="product-media">
+                    <img src="imag/funda-silicone-magsafe.png" alt="Funda Silicone Case y Antishock MagSafe">
+                </div>
+                <h3>Funda Silicone Case y Antishock MagSafe</h3>
+                <p class="price"><strong>$5.000</strong></p>
+                <button type="button" class="btn-cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Agregar al Carrito</button>
+            </article>
+
+            <article class="product-card" data-category="templados" data-product="templados-9d">
+                <div class="product-media">
+                    <img src="imag/Templados-9D-Antiespias.png" alt="Vidrios templados Antiespias y 9D">
+                </div>
+                <h3>Vidrios Templados Antiespias y 9D</h3>
+                <p class="price"><strong>$4.000</strong></p>
+                <button type="button" class="btn-cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Agregar al Carrito</button>
+            </article>
+
+            <article class="product-card" data-category="cubre-camaras" data-product="cubre-camaras-17">
+                <div class="product-media">
+                    <img src="imag/Cubre-Camaras-17-PRO-17-PRO-MAX.png" alt="Cubre Camaras 17 PRO / 17 PRO MAX">
+                </div>
+                <h3>Protector de Camaras 17 PRO / 17 PRO MAX</h3>
+                <p class="price"><strong>$7.000</strong></p>
+                <button type="button" class="btn-cart"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Agregar al Carrito</button>
+            </article>
         </div>
     </section>
 
@@ -85,8 +173,10 @@
     <footer id="contacto">
         <div class="footer-container">
             <div class="footer-brand">
-                <h3>BK FIX STORE</h3>
-                <p>Tu tienda de confianza en accesorios celulares y tecnología.</p>
+                <div class="logo">
+                    <a href="#inicio">BK FIX <span>STORE</span></a>
+                </div>
+                <p>Tu Tienda de Confianza en Accesorios para Celulares y Tecnología.</p>
             </div>
 
             <div class="footer-nav">
@@ -102,8 +192,8 @@
             <div class="footer-social">
                 <h3>Síguenos</h3>
                 <div class="social-links">
-                    <a href="https://www.instagram.com/bk.fixstore" target="_blank" rel="noopener noreferrer" class="instagram-btn" title="Instagram BK FIX STORE">
-                        <i class="fa-brands fa-instagram"></i>
+                    <a href="https://www.instagram.com/bk.fixstore" target="_blank" rel="noopener noreferrer" class="instagram-btn" title="Instagram BK FIX STORE" aria-label="Instagram de BK FIX STORE">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
